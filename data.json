@@ -1,7 +1,7 @@
 {
   "cfg": {
     "title": "2026團購價目表",
-    "updated": "2026/08/20 12:37 更新",
+    "updated": "2026/09/14 16:42 更新",
     "banner": "https://lh3.googleusercontent.com/d/1uRVzESrmK_zFo5Y7QRYGCmn3oYIQiB5b",
     "frozenTagOrder": [
       "料多多！米飯系列",
@@ -416,17 +416,17 @@
       ]
     },
     {
-      "name": "好舒芯醉茄膠囊",
-      "spec": "60顆/盒",
-      "unit": 60,
       "unitLabel": "顆",
-      "official": 1690,
-      "tag": "2026/08/07上市",
-      "img": "https://lh3.googleusercontent.com/d/1swrv8IlEcdhGQilLQQu6_mQwqIGtwQVG",
       "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/1swrv8IlEcdhGQilLQQu6_mQwqIGtwQVG",
       "remark": "首賣活動\n💜好舒芯 (60顆/瓶) \n【一入】➠ 原價 $1,690\n首賣價 $1,499 (89 折，省 $191）\n\n【兩入】➠ 原價 $3,380\n首賣價 $2,699 (8 折，省 $681)\n\n【三入】➠ 原價 $5,070\n首賣價 $3,699 (73 折，省 $1,371)\n\n【1+1 日夜放鬆組合】\n好舒芯x1 + 躺好眠x1 \n➠ $3,299 (85折，現省 $571)\n\n◉ 買2 盒以上送安心守護噴霧*1瓶 (不累贈)❤️‍🔥",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "好舒芯醉茄膠囊",
+      "spec": "60顆/盒",
+      "unit": 60,
+      "official": 1690,
+      "tag": "2026/08/07上市",
       "tiers": [
         {
           "qty": 1,
@@ -624,17 +624,17 @@
       ]
     },
     {
-      "name": "鳳梨寡糖消化酵素飲",
-      "spec": "2包/盒",
-      "unit": 2,
       "unitLabel": "包",
-      "official": 299,
-      "tag": "",
-      "img": "https://lh3.googleusercontent.com/d/1Cu44K1i0MV9eChuW-jatmkgn9sqJhxNh",
       "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/1Cu44K1i0MV9eChuW-jatmkgn9sqJhxNh",
       "remark": "",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "鳳梨寡糖消化酵素飲",
+      "spec": "2包/盒",
+      "unit": 2,
+      "official": 299,
+      "tag": "",
       "tiers": [
         {
           "qty": 1,
@@ -666,17 +666,17 @@
       ]
     },
     {
-      "name": "極光煥白膠原飲",
-      "spec": "2包/盒",
-      "unit": 2,
       "unitLabel": "包",
-      "official": 399,
-      "tag": "",
-      "img": "https://lh3.googleusercontent.com/d/1rJZj7SkeRkWnLWicPbrFDReLPudjDSAS",
       "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/1rJZj7SkeRkWnLWicPbrFDReLPudjDSAS",
       "remark": "",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "極光煥白膠原飲",
+      "spec": "2包/盒",
+      "unit": 2,
+      "official": 399,
+      "tag": "",
       "tiers": [
         {
           "qty": 1,
@@ -771,17 +771,17 @@
       ]
     },
     {
-      "name": "緩醣盾褐藻膠囊",
-      "spec": "40顆/袋",
-      "unit": 40,
       "unitLabel": "袋",
-      "official": 1347,
-      "tag": "",
-      "img": "https://lh3.googleusercontent.com/d/11Voeo_PXCK12XmbBSiw_sNFVXFS8LVaX",
       "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/11Voeo_PXCK12XmbBSiw_sNFVXFS8LVaX",
       "remark": "",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "緩醣盾褐藻膠囊",
+      "spec": "40顆/袋",
+      "unit": 40,
+      "official": 1347,
+      "tag": "",
       "tiers": [
         {
           "qty": 1,
@@ -813,17 +813,17 @@
       ]
     },
     {
-      "name": "躺好眠數羊膠囊",
-      "spec": "40顆/袋",
-      "unit": 40,
       "unitLabel": "袋",
-      "official": 1450,
-      "tag": "",
-      "img": "https://lh3.googleusercontent.com/d/1ErT5n07rOUdf3v3pYLsDg_gwNhNBak7V",
       "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/1ErT5n07rOUdf3v3pYLsDg_gwNhNBak7V",
       "remark": "",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "躺好眠數羊膠囊",
+      "spec": "40顆/袋",
+      "unit": 40,
+      "official": 1450,
+      "tag": "",
       "tiers": [
         {
           "qty": 1,
@@ -876,17 +876,17 @@
       ]
     },
     {
+      "unitLabel": "袋",
+      "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/1TmN3m3rZQsgYp5MOVVqtVrkqJrOLbsZ6",
+      "remark": "",
+      "isOffShelf": false,
+      "onOfficial": false,
       "name": "1000+ 綜合超臨界魚油",
       "spec": "10顆/袋",
       "unit": 10,
-      "unitLabel": "袋",
       "official": 299,
       "tag": "",
-      "img": "https://lh3.googleusercontent.com/d/1TmN3m3rZQsgYp5MOVVqtVrkqJrOLbsZ6",
-      "bgColor": "",
-      "remark": "",
-      "isOffShelf": false,
-      "onOfficial": false,
       "tiers": [
         {
           "qty": 1,
@@ -897,17 +897,17 @@
       ]
     },
     {
+      "unitLabel": "袋",
+      "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/1E_y4KWCGl9d7R3zwubm-c-fQrRWNHyRV",
+      "remark": "",
+      "isOffShelf": false,
+      "onOfficial": false,
       "name": "養泌法豐盈膠囊",
       "spec": "14顆/袋",
       "unit": 14,
-      "unitLabel": "袋",
       "official": 499,
       "tag": "官網新客第二件5折",
-      "img": "https://lh3.googleusercontent.com/d/1E_y4KWCGl9d7R3zwubm-c-fQrRWNHyRV",
-      "bgColor": "",
-      "remark": "",
-      "isOffShelf": false,
-      "onOfficial": false,
       "tiers": [
         {
           "qty": 1,
@@ -918,17 +918,17 @@
       ]
     },
     {
-      "name": "養泌法豐盈膠囊",
-      "spec": "40顆/袋",
-      "unit": 40,
       "unitLabel": "袋",
-      "official": 1180,
-      "tag": "",
-      "img": "https://lh3.googleusercontent.com/d/16y_yihzRJ6iZ9iuFkphxZsVsxngsICXr",
       "bgColor": "",
+      "img": "https://lh3.googleusercontent.com/d/16y_yihzRJ6iZ9iuFkphxZsVsxngsICXr",
       "remark": "",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "養泌法豐盈膠囊",
+      "spec": "40顆/袋",
+      "unit": 40,
+      "official": 1180,
+      "tag": "",
       "tiers": [
         {
           "qty": 1,
@@ -1467,13 +1467,13 @@
       "price": 4399
     },
     {
-      "name": "新組合",
       "remark": "",
       "comboGift": "",
       "comboGiftValue": 0,
       "img": "https://lh3.googleusercontent.com/d/1XrojWxS2Xw2pjgO-TCtD2isi5Edxu59J",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "新組合",
       "items": [
         {
           "productName": "鳳梨寡糖消化酵素飲",
@@ -1489,13 +1489,13 @@
       "price": 1580
     },
     {
-      "name": "新組合",
       "remark": "",
       "comboGift": "",
       "comboGiftValue": 0,
       "img": "",
       "isOffShelf": false,
       "onOfficial": false,
+      "name": "新組合",
       "items": [
         {
           "productName": "躺好眠數羊膠囊",
@@ -1509,6 +1509,28 @@
         }
       ],
       "price": 3088
+    },
+    {
+      "name": "新組合",
+      "remark": "",
+      "comboGift": "",
+      "comboGiftValue": 1,
+      "img": "",
+      "isOffShelf": false,
+      "onOfficial": false,
+      "items": [
+        {
+          "productName": "極光煥白膠原飲",
+          "productSpec": "30包/盒",
+          "qty": 1
+        },
+        {
+          "productName": "好硒利X代謝膠囊",
+          "productSpec": "60顆/瓶",
+          "qty": 1
+        }
+      ],
+      "price": 5999
     }
   ],
   "frozen": [
